@@ -88,6 +88,7 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 
 - [**RTDL**](https://github.com/yandex-research/rtdl): A collection of papers and packages on deep learning for tabular data.
 - [**TALENT**](https://github.com/qile2000/LAMDA-TALENT): A comprehensive toolkit and benchmark for tabular data learning, featuring 30 deep methods, more than 10 classical methods, and 300 diverse tabular datasets.
+- [**TabKit**](https://github.com/LAMDA-Tabular/TabKit): A PyTorch framework for tabular foundation models with modular architectures and a shared scikit-learn-style interface for classification and regression.
 - [**pytorch_tabular**](https://github.com/manujosephv/pytorch_tabular): A standard framework for modelling Deep Learning Models for tabular data.
 - [**pytorch-frame**](https://github.com/pyg-team/pytorch-frame): A modular deep learning framework for building neural network models on heterogeneous tabular data.
 - [**DeepTables**](https://github.com/DataCanvasIO/DeepTables): An easy-to-use toolkit that enables deep learning to unleash great power on tabular data.
