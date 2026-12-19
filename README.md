@@ -96,7 +96,10 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 - ...
 
 ### Other Awesome Repositories
-> **TabPFN and its extensions**
+> **TabPFN and related repositories**
+
+See [General Methods](#general-methods) for recent papers and technical reports, or browse [additional model releases](#additional-model-releases).
+
 - [**TabPFN v1**](https://github.com/PriorLabs/TabPFN/tree/tabpfn_v1): [TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second](https://arxiv.org/abs/2207.01848).
 - [**TabPFN v2**](https://github.com/PriorLabs/TabPFN): [Accurate predictions on small data with a tabular foundation model](https://www.nature.com/articles/s41586-024-08328-6).
 - [**TabPFN extensions**](https://github.com/PriorLabs/tabpfn-extensions).
@@ -224,7 +227,7 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 
 ## General Methods
 
-| Date | Name          | Paper                                                        | Publication | Code                                                         |
+| Date | Name          | Paper or report                                              | Publication | Code or weights                                              |
 | ---: | :------------ | :----------------------------------------------------------- | :---------- | :----------------------------------------------------------- |
 | 2026 | TACO | [End-to-End Compression for Tabular Foundation Models](https://arxiv.org/abs/2602.05649) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/machinelearningnuremberg/TACO) |
 | 2026 | LimiX-2M | [LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models](https://arxiv.org/abs/2606.04485) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/limix-ldm-ai/LimiX) |
@@ -232,10 +235,47 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 | 2026 | TabICLv2 | [TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model](https://arxiv.org/abs/2602.11139) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/soda-inria/tabicl) |
 | 2026 | Relatron | [Relatron: Automating Relational Machine Learning over Relational Databases](https://openreview.net/forum?id=59avbH4HnU) | ICLR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/amazon-science/Automating-Relational-Machine-Learning) |
 | 2026 | CausalFM | [Foundation Models for Causal Inference via Prior-Data Fitted Networks](https://openreview.net/forum?id=d2L1ndOKjq) | ICLR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/yccm/CausalFM) |
+| 2026 | iLTM | [iLTM: Integrated Large Tabular Model](https://arxiv.org/abs/2511.15941) | KDD | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/AI-sandbox/iLTM) |
+| 2026 | MultiModalPFN | [MultiModalPFN: Extending Prior-Data Fitted Networks for Multimodal Tabular Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_MultiModalPFN_Extending_Prior-Data_Fitted_Networks_for_Multimodal_Tabular_Learning_CVPR_2026_paper.html) | CVPR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/too-z/MultiModalPFN) |
+| 2026 | TabDPT-Turbo | [TabDPT-Turbo: Efficient In-Context Learning for Tabular Prediction](https://arxiv.org/abs/2608.01400) | ICML WS | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/layer6ai-labs/TabDPT-inference) |
+| 2026 | IPFN* | [Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model](https://arxiv.org/abs/2612.22012) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/andrijaster/IPFN) |
+| 2026 | Causilo 1.5 | [Causilo 1.5 Technical Report](https://arxiv.org/abs/2612.08668) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/nums-ai/causilo) |
+| 2026 | FirePFN | [FirePFN: Fast In-Context Representation Encoding For Scaling Tabular PFNs](https://arxiv.org/abs/2612.05628) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/LUH-AI/FirePFN) |
+| 2026 | EpICL | [EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference](https://arxiv.org/abs/2612.04473) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/ElSacho/EpICL) |
+| 2026 | Lattice / Lattice-MT | [Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems](https://arxiv.org/abs/2612.02229) | CoRR | [Single-target](https://github.com/hachure-ai/Lattice) / [Multi-target](https://github.com/hachure-ai/Lattice-MT) |
+| 2026 | InducedTFM | [InducedTFMs: A Family of Sub-Quadratic Tabular Foundation Models Using Induced Attention](https://arxiv.org/abs/2611.32504) | CoRR |  |
+| 2026 | Seldon | [Seldon TFM family: Seldon-Mini, Seldon and Seldon+](https://arxiv.org/abs/2611.32257) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/Neuralk-AI/neuralk_oss) |
+| 2026 | WeightedPFN* | [Tabular Foundation Models for Weighted Regression and Classification](https://arxiv.org/abs/2611.29789) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/xiajunwen1007/WeightedPFN) |
+| 2026 | Kumo Tabular | [NVIDIA Kumo Tabular: Pushing the Accuracy-Efficiency Frontier for Tabular Prediction](https://arxiv.org/abs/2611.23001) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/NVIDIA/structured-data-models) |
+| 2026 | TabAbax | [TabAbax: A Tabular Foundation Model Technical Report](https://arxiv.org/abs/2611.00562) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/tababax-research/TabAbax) |
+| 2026 | TICL³ | [Interpretable by Design Tabular Prediction via In-Context Local Linear Learning](https://arxiv.org/abs/2610.39506) | CoRR |  |
+| 2026 | FTFM | [FTFM: Factorized Tabular Foundation Models](https://arxiv.org/abs/2610.25558) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/machinelearningnuremberg/ftfm-official) |
+| 2026 | OrionMoE-v1.0 | [OrionMoE-v1.0: A Mixture-of-Experts Foundation Model for Tabular In-Context Learning](https://arxiv.org/abs/2610.20418) | CoRR |  |
+| 2026 | Tab-Loop | [Recurrent In-Context Learning for Tabular Foundation Models](https://arxiv.org/abs/2610.14998) | CoRR |  |
+| 2026 | Retro | [Thinking in Depth: Retrospective Inference for Tabular Foundation Models](https://arxiv.org/abs/2610.10317) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/LAMDA-Tabular/Retro) |
+| 2026 | TAFFY | [TAFFY: A Task-Adaptive Tabular Foundation Model with In-Context Diversity](https://arxiv.org/abs/2610.07559) | CoRR |  |
+| 2026 | TabFM | [TabFM: A Zero-Shot Foundation Model for Tabular Data](https://arxiv.org/abs/2609.37959) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/google-research/tabfm) |
+| 2026 | LoopICL | [LoopICL: Looping a single transformer block to solve tabular tasks](https://arxiv.org/abs/2609.36108) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/amirbalef/loopicl) |
+| 2026 | Causilo | [Causilo Technical Report](https://arxiv.org/abs/2609.22866) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/nums-ai/causilo) |
+| 2026 | TabPFN-3.5 | [TabPFN-3.5: Technical Report](https://arxiv.org/abs/2609.17895) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/PriorLabs/TabPFN) |
+| 2026 | LimiX-2 | [LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence](https://arxiv.org/abs/2609.17488) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/limix-ldm-ai/LimiX) |
+| 2026 | Mitra-v2 | [Mitra-v2 Technical Report](https://arxiv.org/abs/2609.04540) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://huggingface.co/autogluon/mitra-finetune) |
+| 2026 | Xiaomi-TabLDM | [Xiaomi-TabLDM: A Tabular Foundation Model Technical Report](https://arxiv.org/abs/2609.03880) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/xiaomi-research/xiaomi-tabldm) |
+| 2026 | SOMTab | [SOMTab: Set-Order Mamba for Efficient Tabular In-Context Learning](https://arxiv.org/abs/2608.27882) | CoRR |  |
+| 2026 | EXAONE Tabular 1.0 | [EXAONE Tabular 1.0: Technical Report](https://arxiv.org/abs/2608.25774) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/LGAI-Research/EXAONE-Tabular) |
+| 2026 | TabH2O | [TabH2O: A Unified Foundation Model for Tabular Prediction](https://arxiv.org/abs/2605.18383) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/h2oai/h2ofm) |
+| 2026 | TabPFN-3 | [TabPFN-3: Technical Report](https://arxiv.org/abs/2605.13986) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/PriorLabs/TabPFN) |
+| 2026 | LightPFN 2 | [LightPFN 2: Hub-and-Spoke In-Context Learning for Tables with Millions of Rows](https://github.com/GioOtto/LightPFN/blob/main/paper/LightPFN2_paper.pdf) | Technical report | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/GioOtto/LightPFN) |
+| 2026 | TabSil 1.5 | [TabSil 1.5: Reproducing a Tabular Foundation Model from Published Methods](https://github.com/Aiden-Jeon/tabsil/blob/main/docs/tabsil-1-5-report.pdf) | Technical report | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/Aiden-Jeon/tabsil) |
+| 2026 | TabPFN-4 (preview) | [TabPFN-4: The next step for predictive intelligence](https://priorlabs.ai/technical-reports/tabpfn-4-preview) | Technical report |  |
 | 2025 | TabSTAR*         | [TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields](https://openreview.net/forum?id=FrXHdcTEzE) | NeurIPS        |   [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/alanarazi7/TabSTAR)                           |
 | 2025 | Mitra*         | [Mitra: Mixed Synthetic Priors for Enhancing Tabular Foundation Models](https://arxiv.org/abs/2510.21204) | NeurIPS        |   [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://huggingface.co/autogluon/mitra-classifier)                           |
 | 2025 | TabDPT*       | [Tabdpt: Scaling tabular foundation models](https://arxiv.org/pdf/2410.18164?) | NeurIPS        | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/layer6ai-labs/TabDPT-training) |
 | 2025 | EquiTabPFN*   | [Equitabpfn: A targetpermutation equivariant prior fitted networks](https://arxiv.org/abs/2502.06684) | NeurIPS        |     [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/geoalgo/equitabpfn)               |
+| 2025 | ConTextTab (SAP-RPT-1-OSS) | [ConTextTab: A Semantics-Aware Tabular In-Context Learner](https://arxiv.org/abs/2506.10707) | NeurIPS | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/SAP-samples/sap-rpt-1-oss) |
+| 2025 | TabPFN-2.5 | [TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models](https://arxiv.org/abs/2511.08667) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/PriorLabs/TabPFN) |
+| 2025 | Orion-MSP | [Orion-MSP: Multi-Scale Sparse Attention for Tabular In-Context Learning](https://arxiv.org/abs/2511.02818) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/Lexsi-Labs/Orion-MSP) |
+| 2025 | Real-TabPFN* | [Real-TabPFN: Improving Tabular Foundation Models via Continued Pre-training With Real-World Data](https://arxiv.org/abs/2507.03971) | CoRR | [Checkpoint](https://huggingface.co/Prior-Labs/TabPFN-v2-clf/blob/main/tabpfn-v2-classifier-finetuned-zk73skhh.cpkt) |
 | 2025 | LimiX         | [LimiX: Unleashing Structured-Data Modeling Capability for Generalist Intelligence](https://arxiv.org/abs/2509.03505) | CoRR        |   [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/limix-ldm/LimiX/)                           |
 | 2025 | Beta*         | [Tabpfn unleashed: A scalable and effective solution to tabular classification problems](https://arxiv.org/abs/2502.02527) | ICML        |  [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/LAMDA-Tabular/BETA)                            |
 | 2025 | MotherNet     | [MotherNet: Fast Training and Inference via Hyper-Network Transformers](https://openreview.net/forum?id=6H4jRWKFc3&noteId=qln8G23j4b) | ICLR        | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/microsoft/ticl?tab=readme-ov-file#MotherNet) |
@@ -256,8 +296,14 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 | 2023 | TabPTM        | [Training-free generalization on heterogeneous tabular data via meta-representation](https://arxiv.org/abs/2311.00055) | CoRR        |                                                              |
 | 2023 | TabPFN        | [Tabpfn: A transformer that solves small tabular classification problems in a second](https://openreview.net/forum?id=cp5PvcI6w8_) | ICLR        | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/PriorLabs/TabPFN) |
 
-\* denotes that the method is a variation of TabPFN, some of which requires fine-tuning for downstream tasks.
+\* marks a TabPFN variant. Some variants require fine-tuning on downstream tasks.
 
+### Additional model releases
+
+- **Inpriora** · [Model card](https://huggingface.co/ai-for-data/inpriora) · [Code](https://github.com/ai-for-data/inpriora)
+- **TabDPT v1.3** · [Release notes](https://github.com/layer6ai-labs/TabDPT-inference/releases/tag/v1.3.0) · [Code](https://github.com/layer6ai-labs/TabDPT-inference)
+- **Nori** · [Software record](https://zenodo.org/records/20710462) · [Code](https://github.com/Synthefy/synthefy-nori)
+- **TabPFN-2.6** · [Model card](https://huggingface.co/Prior-Labs/tabpfn_2_6) · [Code](https://github.com/PriorLabs/TabPFN)
 
 
 ## Ensemble Methods
