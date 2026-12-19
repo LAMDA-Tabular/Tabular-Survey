@@ -284,11 +284,13 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
 
 - [Interpretable Deep Clustering for Tabular Data](https://proceedings.mlr.press/v235/svirsky24a.html)
 - [Tabledc: Deep clustering for tabular data](https://arxiv.org/abs/2405.17723)
+- [Weight-Informed Self-Explaining Clustering for Mixed-Type Tabular Data](https://arxiv.org/abs/2604.05857)
 - ...
 
 > **Anomaly Detection**
 
 - [From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection](https://openreview.net/forum?id=wjpdXrHxUi) [[Code](https://github.com/psorus/Outformer)]
+- [RFOD: Random Forest-based Outlier Detection for Mixed-Type Tabular Data](https://ieeexplore.ieee.org/abstract/document/11629329/) [[Code](https://github.com/YihaoAng/RFOD)]
 - [ReTabAD: A Benchmark for Restoring Semantic Context in Tabular Anomaly Detection](https://openreview.net/forum?id=UFwgg44VZq)
 - [uLEAD-TabPFN: Uncertainty-aware Dependency-based Anomaly Detection with TabPFN](https://arxiv.org/abs/2604.20255)
 - [Anomaly detection for tabular data with internal contrastive learning](https://openreview.net/forum?id=_hszZbt46bT)
