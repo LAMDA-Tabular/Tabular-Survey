@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Tabular deep learning</title>
+  <desc id="desc">Three model families differ in how they generalize across tables. Specialized models learn on one distribution, transferable models are fine-tuned and general models predict directly. Ensembles and extensions span these families.</desc>
+  <rect width="1200" height="800" rx="20" fill="#fafbfd"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#182841">
+  <text x="600" y="53" font-size="41" fill="#182841" font-weight="bold" text-anchor="middle">Tabular deep learning</text>
+  <path d="M600 71C545 104 205 46 205 101" stroke="#ed7c41" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 71V101" stroke="#8866d5" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M600 71C655 104 995 46 995 101" stroke="#17a89b" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="71" r="5" fill="#182841" stroke="none" stroke-width="1.5"/>
+  <g transform="translate(205 0)">
+    <circle cx="0" cy="101" r="4" fill="#ed7c41" stroke="none" stroke-width="1.5"/>
+      <path fill="none" stroke="#d6dfea" stroke-width="3.1" stroke-linecap="round" d="M-114 178h.01 M-114 197h.01 M-114 216h.01 M-95 159h.01 M-95 178h.01 M-95 197h.01 M-95 216h.01 M-95 235h.01 M-76 159h.01 M-76 178h.01 M-76 197h.01 M-76 216h.01 M-76 235h.01 M-57 159h.01 M-57 178h.01 M-57 197h.01 M-57 216h.01 M-57 235h.01 M-38 159h.01 M-38 178h.01 M-38 197h.01 M-38 216h.01 M-38 235h.01 M-19 159h.01 M-19 178h.01 M-19 197h.01 M-19 216h.01 M-19 235h.01 M0 159h.01 M0 178h.01 M0 197h.01 M0 216h.01 M0 235h.01 M19 159h.01 M19 178h.01 M19 197h.01 M19 216h.01 M19 235h.01 M38 159h.01 M38 178h.01 M38 197h.01 M38 216h.01 M38 235h.01 M57 159h.01 M57 178h.01 M57 197h.01 M57 216h.01 M57 235h.01 M76 159h.01 M76 178h.01 M76 197h.01 M76 216h.01 M76 235h.01 M95 159h.01 M95 178h.01 M95 197h.01 M95 216h.01 M95 235h.01 M114 178h.01 M114 197h.01 M114 216h.01"/>
+    <ellipse cx="0" cy="258" rx="82" ry="8" fill="#ffe5cd"/>
+    <g transform="translate(0 211) scale(1)">
+      <path d="M-84 0v8l84 43 84-43V0" stroke="#ae481d" stroke-width="1.6" fill="#ffb388" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 43v8l84-43V0Z" stroke="#ae481d" stroke-width="1.4" fill="#ed7c41" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(14 7.15 -14 7.15 0 -43)">
+        <path d="M0 0H6V6H0Z" stroke="#ae481d" stroke-width="0.13" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="0.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="0.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="0.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="0.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="0.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffb388"/>
+        <rect x="1.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="1.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="1.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffb388"/>
+        <rect x="1.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="1.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="1.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="2.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="2.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="2.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="2.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="2.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="2.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="3.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="3.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="3.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="3.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="3.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffb388"/>
+        <rect x="3.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="4.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="4.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffb388"/>
+        <rect x="4.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="4.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="4.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="4.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="5.045" y="0.045" width=".91" height=".91" rx=".08" fill="#ed7c41"/>
+        <rect x="5.045" y="1.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="5.045" y="2.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="5.045" y="3.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="5.045" y="4.045" width=".91" height=".91" rx=".08" fill="#ffe5cd"/>
+        <rect x="5.045" y="5.045" width=".91" height=".91" rx=".08" fill="#ffb388"/>
+      </g>
+    </g>
+    <path d="M-41 197V183 M41 197V183 M0 210V197" stroke="#ae481d" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(0 165)">
+      <path d="M-41 -18L0 -32" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-41 -18L0 0" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-41 -18L0 32" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-41 18L0 -32" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-41 18L0 0" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-41 18L0 32" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -32L41 -18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 -32L41 18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 0L41 -18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 0L41 18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 32L41 -18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 32L41 18" stroke="#ed7c41" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-41" cy="-18" r="6.5" fill="#fff" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="-41" cy="18" r="6.5" fill="#fff" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="0" cy="-32" r="6.5" fill="#ed7c41" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="0" cy="0" r="6.5" fill="#ed7c41" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="0" cy="32" r="6.5" fill="#ed7c41" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="41" cy="-18" r="6.5" fill="#fff" stroke="#ae481d" stroke-width="2"/>
+      <circle cx="41" cy="18" r="6.5" fill="#fff" stroke="#ae481d" stroke-width="2"/>
+    </g>
+  </g>
+  <g transform="translate(600 0)">
+    <circle cx="0" cy="101" r="4" fill="#8866d5" stroke="none" stroke-width="1.5"/>
+      <path fill="none" stroke="#d6dfea" stroke-width="3.1" stroke-linecap="round" d="M-114 178h.01 M-114 197h.01 M-114 216h.01 M-95 159h.01 M-95 178h.01 M-95 197h.01 M-95 216h.01 M-95 235h.01 M-76 159h.01 M-76 178h.01 M-76 197h.01 M-76 216h.01 M-76 235h.01 M-57 159h.01 M-57 178h.01 M-57 197h.01 M-57 216h.01 M-57 235h.01 M-38 159h.01 M-38 178h.01 M-38 197h.01 M-38 216h.01 M-38 235h.01 M-19 159h.01 M-19 178h.01 M-19 197h.01 M-19 216h.01 M-19 235h.01 M0 159h.01 M0 178h.01 M0 197h.01 M0 216h.01 M0 235h.01 M19 159h.01 M19 178h.01 M19 197h.01 M19 216h.01 M19 235h.01 M38 159h.01 M38 178h.01 M38 197h.01 M38 216h.01 M38 235h.01 M57 159h.01 M57 178h.01 M57 197h.01 M57 216h.01 M57 235h.01 M76 159h.01 M76 178h.01 M76 197h.01 M76 216h.01 M76 235h.01 M95 159h.01 M95 178h.01 M95 197h.01 M95 216h.01 M95 235h.01 M114 178h.01 M114 197h.01 M114 216h.01"/>
+    <ellipse cx="0" cy="258" rx="82" ry="8" fill="#e8dffa"/>
+    <g transform="translate(0 210) scale(1)">
+      <path d="M-84 0v8l84 43 84-43V0" stroke="#6741ad" stroke-width="1.6" fill="#bda5f6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 43v8l84-43V0Z" stroke="#6741ad" stroke-width="1.4" fill="#8866d5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(14 7.15 -14 7.15 0 -43)">
+        <path d="M0 0H6V6H0Z" stroke="#6741ad" stroke-width="0.13" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="0.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="1.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="2.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="2.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="3.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="4.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="3.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="4.045" y="1.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="4.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="5.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+      </g>
+    </g>
+    <g transform="translate(0 186) scale(1)">
+      <path d="M-84 0v8l84 43 84-43V0" stroke="#6741ad" stroke-width="1.6" fill="#bda5f6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 43v8l84-43V0Z" stroke="#6741ad" stroke-width="1.4" fill="#8866d5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(14 7.15 -14 7.15 0 -43)">
+        <path d="M0 0H6V6H0Z" stroke="#6741ad" stroke-width="0.13" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="0.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="1.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="2.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="2.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="3.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="4.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="3.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="4.045" y="1.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="4.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="5.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+      </g>
+    </g>
+    <g transform="translate(0 161) scale(1)">
+      <path d="M-84 0v8l84 43 84-43V0" stroke="#6741ad" stroke-width="1.6" fill="#bda5f6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 43v8l84-43V0Z" stroke="#6741ad" stroke-width="1.4" fill="#8866d5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(14 7.15 -14 7.15 0 -43)">
+        <path d="M0 0H6V6H0Z" stroke="#6741ad" stroke-width="0.13" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="0.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="0.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="1.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="2.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="1.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="1.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="2.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="2.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="3.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="3.045" y="4.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="3.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="4.045" y="1.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+        <rect x="4.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="4.045" y="5.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="0.045" width=".91" height=".91" rx=".08" fill="#8866d5"/>
+        <rect x="5.045" y="1.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="2.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="3.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="4.045" width=".91" height=".91" rx=".08" fill="#e8dffa"/>
+        <rect x="5.045" y="5.045" width=".91" height=".91" rx=".08" fill="#bda5f6"/>
+      </g>
+    </g>
+    <path d="M94 160C125 173 125 207 94 223m4-16-4 16 17 2" stroke="#6741ad" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(995 0)">
+    <circle cx="0" cy="101" r="4" fill="#17a89b" stroke="none" stroke-width="1.5"/>
+      <path fill="none" stroke="#d6dfea" stroke-width="3.1" stroke-linecap="round" d="M-114 178h.01 M-114 197h.01 M-114 216h.01 M-95 159h.01 M-95 178h.01 M-95 197h.01 M-95 216h.01 M-95 235h.01 M-76 159h.01 M-76 178h.01 M-76 197h.01 M-76 216h.01 M-76 235h.01 M-57 159h.01 M-57 178h.01 M-57 197h.01 M-57 216h.01 M-57 235h.01 M-38 159h.01 M-38 178h.01 M-38 197h.01 M-38 216h.01 M-38 235h.01 M-19 159h.01 M-19 178h.01 M-19 197h.01 M-19 216h.01 M-19 235h.01 M0 159h.01 M0 178h.01 M0 197h.01 M0 216h.01 M0 235h.01 M19 159h.01 M19 178h.01 M19 197h.01 M19 216h.01 M19 235h.01 M38 159h.01 M38 178h.01 M38 197h.01 M38 216h.01 M38 235h.01 M57 159h.01 M57 178h.01 M57 197h.01 M57 216h.01 M57 235h.01 M76 159h.01 M76 178h.01 M76 197h.01 M76 216h.01 M76 235h.01 M95 159h.01 M95 178h.01 M95 197h.01 M95 216h.01 M95 235h.01 M114 178h.01 M114 197h.01 M114 216h.01"/>
+    <ellipse cx="0" cy="258" rx="82" ry="8" fill="#d4f4ed"/>
+    <g transform="translate(0 208) scale(1.03)">
+      <path d="M-84 0v8l84 43 84-43V0" stroke="#00746e" stroke-width="1.6" fill="#78d6c4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M0 43v8l84-43V0Z" stroke="#00746e" stroke-width="1.4" fill="#17a89b" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(14 7.15 -14 7.15 0 -43)">
+        <path d="M0 0H6V6H0Z" stroke="#00746e" stroke-width="0.13" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="0.045" y="0.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="0.045" y="1.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="0.045" y="2.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="0.045" y="3.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="0.045" y="4.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="0.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+        <rect x="1.045" y="0.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="1.045" y="1.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="1.045" y="2.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="1.045" y="3.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="1.045" y="4.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="1.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+        <rect x="2.045" y="0.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="2.045" y="1.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="2.045" y="2.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="2.045" y="3.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="2.045" y="4.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="2.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+        <rect x="3.045" y="0.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="3.045" y="1.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="3.045" y="2.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="3.045" y="3.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="3.045" y="4.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="3.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+        <rect x="4.045" y="0.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="4.045" y="1.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="4.045" y="2.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="4.045" y="3.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="4.045" y="4.045" width=".91" height=".91" rx=".08" fill="#d4f4ed"/>
+        <rect x="4.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+        <rect x="5.045" y="0.045" width=".91" height=".91" rx=".08" fill="#78d6c4"/>
+        <rect x="5.045" y="1.045" width=".91" height=".91" rx=".08" fill="#78d6c4"/>
+        <rect x="5.045" y="2.045" width=".91" height=".91" rx=".08" fill="#78d6c4"/>
+        <rect x="5.045" y="3.045" width=".91" height=".91" rx=".08" fill="#78d6c4"/>
+        <rect x="5.045" y="4.045" width=".91" height=".91" rx=".08" fill="#78d6c4"/>
+        <rect x="5.045" y="5.045" width=".91" height=".91" rx=".08" fill="#17a89b"/>
+      </g>
+    </g>
+    <path d="M0 242V183" stroke="#00746e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="242" r="4" fill="#00746e" stroke="none" stroke-width="1.5"/>
+    <circle cx="0" cy="160" r="27" fill="white" stroke="#00746e" stroke-width="2"/>
+    <path d="M-14 162L-4 171 15 150" stroke="#17a89b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M402 292v350" stroke="#d6dfea" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M798 292v350" stroke="#d6dfea" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="205" y="307" font-size="31" fill="#ae481d" font-weight="bold" text-anchor="middle">Specialized</text>
+  <text x="205" y="343" font-size="20" fill="#43546B" text-anchor="middle">Train and test on data from</text>
+  <text x="205" y="370" font-size="20" fill="#43546B" text-anchor="middle">the same distribution.</text>
+  <text x="600" y="307" font-size="31" fill="#6741ad" font-weight="bold" text-anchor="middle">Transferable</text>
+  <text x="600" y="343" font-size="20" fill="#43546B" text-anchor="middle">Pretrain on source data, then</text>
+  <text x="600" y="370" font-size="20" fill="#43546B" text-anchor="middle">fine-tune on a target task.</text>
+  <text x="995" y="307" font-size="31" fill="#00746e" font-weight="bold" text-anchor="middle">General</text>
+  <text x="995" y="343" font-size="20" fill="#43546B" text-anchor="middle">Predict on new tables without</text>
+  <text x="995" y="370" font-size="20" fill="#43546B" text-anchor="middle">task-specific fine-tuning.</text>
+  <g transform="translate(45 416)">
+    <path d="M0 0V188" stroke="#ffb388" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="6" fill="#fafbfd" stroke="#ed7c41" stroke-width="3"/>
+    <text x="20" y="7" font-size="22" fill="#182841" font-weight="bold">Features</text>
+    <text x="20" y="35" font-size="19" fill="#43546B">Encoding, selection, projection</text>
+    <text x="20" y="58" font-size="19" fill="#43546B">and feature interaction</text>
+    <circle cx="0" cy="94" r="6" fill="#fafbfd" stroke="#ed7c41" stroke-width="3"/>
+    <text x="20" y="101" font-size="22" fill="#182841" font-weight="bold">Samples</text>
+    <text x="20" y="129" font-size="19" fill="#43546B">Sample interaction and</text>
+    <text x="20" y="152" font-size="19" fill="#43546B">neighbor retrieval</text>
+    <circle cx="0" cy="188" r="6" fill="#fafbfd" stroke="#ed7c41" stroke-width="3"/>
+    <text x="20" y="195" font-size="22" fill="#182841" font-weight="bold">Objectives</text>
+    <text x="20" y="223" font-size="19" fill="#43546B">Loss functions and regularization</text>
+  </g>
+  <g transform="translate(443 416)">
+    <path d="M0 0V188" stroke="#bda5f6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="6" fill="#fafbfd" stroke="#8866d5" stroke-width="3"/>
+    <text x="20" y="7" font-size="22" fill="#182841" font-weight="bold">Homogeneous transfer</text>
+    <text x="20" y="35" font-size="19" fill="#43546B">Transfer between tables with</text>
+    <text x="20" y="58" font-size="19" fill="#43546B">the same feature schema.</text>
+    <circle cx="0" cy="94" r="6" fill="#fafbfd" stroke="#8866d5" stroke-width="3"/>
+    <text x="20" y="101" font-size="22" fill="#182841" font-weight="bold">Heterogeneous transfer</text>
+    <text x="20" y="129" font-size="19" fill="#43546B">Transfer across tables with</text>
+    <text x="20" y="152" font-size="19" fill="#43546B">different feature schemas.</text>
+    <circle cx="0" cy="188" r="6" fill="#fafbfd" stroke="#8866d5" stroke-width="3"/>
+    <text x="20" y="195" font-size="22" fill="#182841" font-weight="bold">Cross-modal transfer</text>
+    <text x="20" y="223" font-size="19" fill="#43546B">Use language or vision models.</text>
+  </g>
+  <g transform="translate(838 416)">
+    <path d="M0 0V188" stroke="#78d6c4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="6" fill="#fafbfd" stroke="#17a89b" stroke-width="3"/>
+    <text x="20" y="7" font-size="22" fill="#182841" font-weight="bold">Raw-feature-based methods</text>
+    <text x="20" y="35" font-size="19" fill="#43546B">Work directly with the values</text>
+    <text x="20" y="58" font-size="19" fill="#43546B">in each row.</text>
+    <circle cx="0" cy="94" r="6" fill="#fafbfd" stroke="#17a89b" stroke-width="3"/>
+    <text x="20" y="101" font-size="22" fill="#182841" font-weight="bold">TabPFN variants</text>
+    <text x="20" y="129" font-size="19" fill="#43546B">Use labeled rows as context</text>
+    <text x="20" y="152" font-size="19" fill="#43546B">for new predictions.</text>
+    <circle cx="0" cy="188" r="6" fill="#fafbfd" stroke="#17a89b" stroke-width="3"/>
+    <text x="20" y="195" font-size="22" fill="#182841" font-weight="bold">Semantics-based methods</text>
+    <text x="20" y="223" font-size="19" fill="#43546B">Use the meaning of each field.</text>
+  </g>
+  <path d="M36 681H1164" stroke="#d6dfea" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(47 738)">
+    <path d="M0 -21L31 0" stroke="#182841" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="-21" r="5" fill="#ed7c41" stroke="none" stroke-width="1.5"/>
+    <path d="M0 0L31 0" stroke="#182841" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="5" fill="#17a89b" stroke="none" stroke-width="1.5"/>
+    <path d="M0 21L31 0" stroke="#182841" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="21" r="5" fill="#8866d5" stroke="none" stroke-width="1.5"/>
+    <circle cx="31" cy="0" r="6" fill="#182841" stroke="none" stroke-width="1.5"/>
+    <text x="58" y="-4" font-size="22" fill="#182841" font-weight="bold">Ensemble methods</text>
+    <text x="58" y="25" font-size="19" fill="#43546B">Combine predictions from multiple models.</text>
+  </g>
+  <g transform="translate(565 738)">
+    <path d="M0 0h36M18-18v36" stroke="#182841" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="5" fill="#8866d5" stroke="none" stroke-width="1.5"/>
+    <circle cx="36" cy="0" r="5" fill="#17a89b" stroke="none" stroke-width="1.5"/>
+    <circle cx="18" cy="-18" r="5" fill="#ed7c41" stroke="none" stroke-width="1.5"/>
+    <circle cx="18" cy="18" r="5" fill="#8866d5" stroke="none" stroke-width="1.5"/>
+    <circle cx="18" cy="0" r="6" fill="#182841" stroke="none" stroke-width="1.5"/>
+    <text x="56" y="-4" font-size="22" fill="#182841" font-weight="bold">Other extensions</text>
+    <text x="56" y="25" font-size="19" fill="#43546B">Open environments, multimodal data and table understanding.</text>
+  </g>
+</g>
+</svg>

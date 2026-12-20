@@ -53,7 +53,7 @@ Additionally, we explore ensemble methods, which integrate the strengths of mult
   <img src="resources/taxo.png" width="90%">
 </div>
 <div align="center">
-  <img src="resources/Tabular_Deep_Learning.png" width="90%">
+  <img src="resources/Tabular_Deep_Learning.svg" width="100%" alt="Tabular deep learning taxonomy comparing specialized, transferable and general methods, with ensembles and other extensions">
 </div>
 
 ## Some Basic Resources
