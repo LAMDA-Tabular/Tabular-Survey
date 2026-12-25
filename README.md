@@ -63,6 +63,7 @@ Linked benchmark names open their leaderboards.
 
 | Date | Name                                  | Paper or release                                             | Publication | Code or data                                                 |
 | ---- | ------------------------------------- | ------------------------------------------------------------ | ----------- | ------------------------------------------------------------ |
+| 2026 | Order or Not | [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/chrishat310/order-or-not) |
 | 2026 | TaR-ViR | [Beyond Text-Only: Towards Multimodal Table Retrieval in Open-World](https://openreview.net/forum?id=4QPgqdQmYn) | ICLR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/Trustworthy-Information-Access/Tab-ViR) |
 | 2026 | TABLET | [TABLET: A Large-Scale Dataset for Robust Visual Table Understanding](https://openreview.net/forum?id=5UbeQDlYDj) | ICLR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/alonsoapp/TABLET) |
 | 2026 | SPARTA | [SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables](https://openreview.net/forum?id=8KE9qvKhM4) | ICLR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/pshlego/SPARTA/tree/main) |
@@ -153,6 +154,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date |      Name      |                            Paper                             |     Publication     |                             Code                             |
 | -- | ------------ | ---------------------------------------------------------- | ----------------- | ---------------------------------------------------------- |
+| 2026 | KERMIT-Boost | [Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.40352) | CoRR | |
 | 2026 | pTNAS | [pTNAS: Progressive Neural Architecture Search for Tabular Data](https://icml.cc/virtual/2026/poster/66496) | ICML | |
 | 2026 | TabPack | [TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning](https://arxiv.org/abs/2607.05380) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/yandex-research/tabpack) |
 | 2025 |   xRFM    | [xRFM: Accurate, scalable, and interpretable feature learning models for tabular data](https://arxiv.org/abs/2508.10053) |        CoRR         | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/dmbeaglehole/xRFM) |
@@ -200,6 +202,9 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date | Name             | Paper                                                        | Publication        | Code                                                         |
 | ---: | :--------------- | :----------------------------------------------------------- | :----------------- | :----------------------------------------------------------- |
+| 2026 | CoCoTab | [CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification](https://arxiv.org/abs/2612.34981) | CoRR | |
+| 2026 |  | [When Does Fine-Tuning Help Tabular Foundation Models?](https://arxiv.org/abs/2612.31665) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/hujuDev/tfm-finetuning) |
+| 2026 | TANI | [TANI: Tabular Foundation Model Adaptation for Causal Inference under Network Interference](https://arxiv.org/abs/2612.18119) | CoRR | |
 | 2026 | TabularBERT | [TabularBERT: Binning-Based Self-Supervised Learning for Tabular Representation](https://icml.cc/virtual/2026/poster/63601) | ICML | |
 | 2026 | TL-ANDI | [Context-Constrained Transfer Learning for Tabular Foundation Models via Data Distillation](https://arxiv.org/abs/2607.04809) | CoRR | |
 | 2026 |  | [Schema-Adaptive Tabular Representation Learning with LLMs for Generalizable Multimodal Clinical Reasoning](https://arxiv.org/abs/2604.11835) | CoRR | |
@@ -251,6 +256,11 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date | Name          | Paper or report                                              | Publication | Code or weights                                              |
 | ---: | :------------ | :----------------------------------------------------------- | :---------- | :----------------------------------------------------------- |
+| 2026 | PICS | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/oroelipas/PICS) |
+| 2026 | XPFN | [XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions](https://arxiv.org/abs/2612.34571) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/ruid7181/XPFN) |
+| 2026 |  | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | CoRR | |
+| 2026 | TabPFN (label ranking) | [Training-Free Label Ranking with Tabular Foundation Models](https://arxiv.org/abs/2612.27505) | CoRR | |
+| 2026 |  | [Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models](https://arxiv.org/abs/2612.26375) | CoRR | |
 | 2026 | TACO | [End-to-End Compression for Tabular Foundation Models](https://arxiv.org/abs/2602.05649) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/machinelearningnuremberg/TACO) |
 | 2026 | LimiX-2M | [LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models](https://arxiv.org/abs/2606.04485) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/limix-ldm-ai/LimiX) |
 | 2026 | TabSwift | [TabSwift: An Efficient Tabular Foundation Model with Row-Wise Attention](https://arxiv.org/abs/2606.07345) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/LAMDA-Tabular/TabSwift) |
@@ -332,6 +342,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date | Name          | Paper                                                        | Publication | Code                                                         |
 | ---: | :------------ | :----------------------------------------------------------- | :---------- | :----------------------------------------------------------- |
+| 2026 | MMView | [Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning](https://arxiv.org/abs/2612.40043) | CoRR | |
 | 2025 |   TabM    | [TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling](https://arxiv.org/abs/2410.24210) |        ICLR         | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/yandex-research/tabm) |
 | 2025 | TabPFN v2 | [Accurate predictions on small data with a tabular foundation model](https://www.nature.com/articles/s41586-024-08328-6) | Nature      | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/PriorLabs/TabPFN) |
 | 2025 |   Beta    | [Tabpfn unleashed: A scalable and effective solution to tabular classification problems](https://arxiv.org/abs/2502.02527) | CoRR        |    |
@@ -370,6 +381,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Tabular Generation**
 
+- [NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Text](https://arxiv.org/abs/2612.27110) [[Code](https://github.com/gdiaz95/Synthetic_data_generation_llm)]
 - [Active Tabular Augmentation via Policy-Guided Diffusion Inpainting](https://arxiv.org/abs/2605.10315) [[Code](https://github.com/oooranz/TAP)]
 - [AugMask: Training Diffusion Models on Incomplete Tabular Data via Stochastic Augmentation and Masking](https://arxiv.org/abs/2606.03347) 
 - [GATD: Geometry-Aware Tabular Diffusion](https://arxiv.org/abs/2606.02607)
@@ -383,6 +395,8 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Interpretability**
 
+- [Learning Instance-Specific Neural Decision Trees with Hypernetworks](https://arxiv.org/abs/2612.39928) [[Code](https://github.com/simonepiaggesi/hndt)]
+- [When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification](https://arxiv.org/abs/2612.21520)
 - [Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models](https://openreview.net/forum?id=IxpVGcg39J) [[Code](https://github.com/amirbalef/is_one_layer_enough)]
 - [Tabnet: Attentive interpretable tabular learning](https://ojs.aaai.org/index.php/AAAI/article/view/16826)
 - [Tabtransformer: Tabular data modeling using contextual embeddings](https://arxiv.org/abs/2012.06678)
@@ -392,6 +406,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Open-Environment Tabular Machine Learning**
 
+- [TFM as Policy: Learning to Act in Context with Tabular Foundation Models](https://arxiv.org/abs/2612.21758)
 - [Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment](https://arxiv.org/abs/2605.04363) [[Code](https://github.com/seunghan96/DistPFN)]
 - [Prior-free Tabular Test-time Adaptation](https://openreview.net/forum?id=BgSDPE24pa) [[Code](https://github.com/rundohe/PFT3A)]
 - [TabM: Advancing Tabular Deep Learning with Parameter-Efficient Ensembling](https://arxiv.org/abs/2410.24210)	
