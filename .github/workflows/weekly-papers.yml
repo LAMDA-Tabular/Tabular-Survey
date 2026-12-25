@@ -1,5 +1,9 @@
 name: Weekly tabular papers
 on:
+  # Smoke-test changes to this workflow on main without publishing papers.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weekly-papers.yml']
   schedule:
     - cron: '17 1 * * 1'  # Monday 09:17 Asia/Shanghai
   workflow_dispatch:
@@ -21,8 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      PAPER_MODE: ${{ vars.PAPER_MODE || 'pr' }}
-      PREVIEW: ${{ github.event_name == 'workflow_dispatch' && inputs.preview }}
+      PAPER_MODE: ${{ vars.PAPER_MODE || 'direct' }}
+      PREVIEW: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.preview) }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -34,7 +38,8 @@ jobs:
         run: |
           set -euo pipefail
           case "$PAPER_MODE" in pr|direct) ;; *) echo "Set PAPER_MODE to pr or direct"; exit 1;; esac
-          if [[ "$PREVIEW" != true ]]; then
+          echo "Mode=$PAPER_MODE, preview=$PREVIEW"
+          if [[ "$PREVIEW" != true && "$PAPER_MODE" == pr ]]; then
             pending=$(gh pr list --state open --base main --limit 200 --json headRefName,isCrossRepository \
               --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("bot/weekly-papers-")))] | length')
             if [[ "$pending" != 0 ]]; then
@@ -53,9 +58,14 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.TABULAR_OPENAI_API_KEY }}
           PAPER_MODEL: ${{ vars.PAPER_MODEL }}
-        run: python3 scripts/weekly_papers.py --write
+        run: |
+          if [[ "$PREVIEW" == true ]]; then
+            python3 scripts/weekly_papers.py
+          else
+            python3 scripts/weekly_papers.py --write
+          fi
       - name: Publish one change if needed
-        if: steps.check.outputs.proceed == 'yes' && env.PREVIEW != 'true'
+        if: steps.check.outputs.proceed == 'yes' && env.PREVIEW == 'false' && github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
