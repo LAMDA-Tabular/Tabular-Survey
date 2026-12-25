@@ -3,7 +3,7 @@ on:
   # Smoke-test changes to this workflow on main without publishing papers.
   push:
     branches: [main]
-    paths: ['.github/workflows/weekly-papers.yml']
+    paths: ['.github/workflows/weekly-papers.yml', 'scripts/weekly_papers.py']
   schedule:
     - cron: '17 1 * * 1'  # Monday 09:17 Asia/Shanghai
   workflow_dispatch:

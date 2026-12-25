@@ -4,7 +4,7 @@ The workflow runs on Mondays at 09:17 in China (01:17 UTC) after it is merged in
 
 ## Publishing and previews
 
-1. A change to the workflow file on main triggers an automatic preview. To preview manually in Actions, select **Weekly tabular papers**, then **Run workflow** on main. Leave **Preview only** checked. Review the candidates and screening method in the run summary. A preview makes no commits.
+1. A change to the workflow file or screening script on main triggers an automatic preview. To preview manually in Actions, select **Weekly tabular papers**, then **Run workflow** on main. Leave **Preview only** checked. Review the candidates and screening method in the run summary. A preview makes no commits.
 2. For scheduled runs or a manual run with preview unchecked, the default mode commits up to 15 model-selected papers directly to main in a single README-only change. No changes means no commit. Missing credentials, invalid model output or a failed API request stop the run before publication.
 3. Review relevance, category, venue, code links and method names. The script uses CoRR for preprints and leaves unverified code links blank. It inserts each paper into one of the five tables or seven extension lists. The initial submission year determines the table year.
 
@@ -13,7 +13,7 @@ Direct publishing requires that branch rules allow GitHub Actions to push to mai
 ## Screening options
 
 - Only review mode or a local run can use title rules without a key. These rules can miss or misclassify papers.
-- Set the Actions secret `TABULAR_OPENAI_API_KEY` to enable model screening. Each run, including a preview, can send up to 60 public arXiv IDs, titles and abstract excerpts to OpenAI in batches of 10. API charges apply. The default model is `gpt-5.4-mini`. The optional variable `PAPER_MODEL` selects a Chat Completions model supporting JSON mode. The model only selects IDs and categories. The script builds links from arXiv metadata.
+- Set the Actions secret `TABULAR_OPENAI_API_KEY` to enable model screening. Each run, including a preview, can send up to 60 public arXiv IDs, titles and abstract excerpts to OpenAI in batches of 10. API charges apply. The default model is `gpt-5.4-mini`. The optional variable `PAPER_MODEL` selects a Chat Completions model supporting strict structured outputs. The model only selects IDs and categories. The script builds links from arXiv metadata.
 - The default `PAPER_MODE` is `direct`. Set the repository variable `PAPER_MODE` to `pr` to require review. Delete the variable to return to automatic publication. To pause all scheduled updates, disable the workflow in Actions.
 
 ## Local checks

@@ -96,3 +96,33 @@ class TestWeekly(unittest.TestCase):
                     w.select([LADDER], "test")
             else:
                 self.assertEqual(len(w.select([LADDER], "test")), int("general" in result.values()))
+
+    @patch.object(w, "request")
+    def test_batch_schema(self, request):
+        assigned = {LADDER["id"]: "general", GAUGE["id"]: "skip"}
+        request.return_value = json.dumps({"choices": [
+            {"message": {"content": json.dumps(assigned)}, "finish_reason": "stop"}
+        ]})
+        self.assertEqual(w.select([LADDER, GAUGE], "test"), [(LADDER, "general")])
+        fmt = json.loads(request.call_args.args[1])["response_format"]
+        self.assertEqual(fmt["type"], "json_schema")
+        self.assertTrue(fmt["json_schema"]["strict"])
+        schema = fmt["json_schema"]["schema"]
+        self.assertFalse(schema["additionalProperties"])
+        self.assertEqual(set(schema["required"]), set(assigned))
+        self.assertEqual(set(schema["properties"]), set(assigned))
+        for prop in schema["properties"].values():
+            self.assertEqual(set(prop["enum"]), set(w.SECTIONS) | {"skip"})
+
+    @patch.object(w, "request")
+    def test_incomplete_batch_stops_publication(self, request):
+        request.return_value = json.dumps({"choices": [
+            {"message": {"content": json.dumps({LADDER["id"]: "general"})}, "finish_reason": "stop"}
+        ]})
+        with self.assertRaisesRegex(ValueError, "IDs"):
+            w.select([LADDER, GAUGE], "test")
+        request.return_value = json.dumps({"choices": [
+            {"message": {"content": None}, "finish_reason": "length"}
+        ]})
+        with self.assertRaisesRegex(ValueError, "complete"):
+            w.select([LADDER], "test")
