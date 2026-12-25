@@ -1,0 +1,90 @@
+name: Weekly tabular papers
+on:
+  # Smoke-test changes to this workflow on main without publishing papers.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weekly-papers.yml']
+  schedule:
+    - cron: '17 1 * * 1'  # Monday 09:17 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "Preview only (no push or PR)"
+        type: boolean
+        required: true
+        default: true
+concurrency:
+  group: weekly-tabular-papers
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  curate:
+    if: github.ref == 'refs/heads/main' && github.repository == 'LAMDA-Tabular/Tabular-Survey'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PAPER_MODE: ${{ vars.PAPER_MODE || 'direct' }}
+      PREVIEW: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.preview) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Verify configuration and avoid overlapping proposals
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          case "$PAPER_MODE" in pr|direct) ;; *) echo "Set PAPER_MODE to pr or direct"; exit 1;; esac
+          echo "Mode=$PAPER_MODE, preview=$PREVIEW"
+          if [[ "$PREVIEW" != true && "$PAPER_MODE" == pr ]]; then
+            pending=$(gh pr list --state open --base main --limit 200 --json headRefName,isCrossRepository \
+              --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("bot/weekly-papers-")))] | length')
+            if [[ "$pending" != 0 ]]; then
+              echo "Review the previous weekly PR first. Rerun after merging or closing it." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          echo "proceed=yes" >> "$GITHUB_OUTPUT"
+      - name: Check layout and run offline tests
+        if: steps.check.outputs.proceed == 'yes'
+        run: |
+          python3 -m unittest discover -s scripts -p test_weekly_papers.py
+          python3 scripts/weekly_papers.py --check
+      - name: Screen new papers and update the runner's copy
+        if: steps.check.outputs.proceed == 'yes'
+        env:
+          OPENAI_API_KEY: ${{ secrets.TABULAR_OPENAI_API_KEY }}
+          PAPER_MODEL: ${{ vars.PAPER_MODEL }}
+        run: |
+          if [[ "$PREVIEW" == true ]]; then
+            python3 scripts/weekly_papers.py
+          else
+            python3 scripts/weekly_papers.py --write
+          fi
+      - name: Publish one change if needed
+        if: steps.check.outputs.proceed == 'yes' && env.PREVIEW == 'false' && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then exit 0; fi
+          git diff --check -- README.md
+          read -r added removed file < <(git diff --numstat -- README.md)
+          [[ "$file" == README.md && "$removed" == 0 && "$added" -ge 1 && "$added" -le 15 ]]
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          title="Add $added tabular paper(s) from arXiv ($(date -u +%F))"
+          git add -- README.md
+          git commit -m "$title" -- README.md
+          if [[ "$PAPER_MODE" == direct ]]; then
+            git push origin HEAD:refs/heads/main
+          else
+            branch="bot/weekly-papers-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+            git push origin "HEAD:refs/heads/$branch"
+            echo "[Review the proposed changes]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch)" >> "$GITHUB_STEP_SUMMARY"
+            gh pr create --base main --head "$branch" --title "$title" \
+              --body "Review relevance, section, method name, publication status and code links before merging. Screening details: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
