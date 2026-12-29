@@ -256,6 +256,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date | Name          | Paper or report                                              | Publication | Code or weights                                              |
 | ---: | :------------ | :----------------------------------------------------------- | :---------- | :----------------------------------------------------------- |
+| 2026 | Rondo | [Folding Pretrained Tabular Foundation Models](https://arxiv.org/abs/2612.42556) | CoRR | |
 | 2026 | PICS | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/oroelipas/PICS) |
 | 2026 | XPFN | [XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions](https://arxiv.org/abs/2612.34571) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/ruid7181/XPFN) |
 | 2026 |  | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | CoRR | |
