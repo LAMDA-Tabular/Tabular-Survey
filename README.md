@@ -154,6 +154,8 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date |      Name      |                            Paper                             |     Publication     |                             Code                             |
 | -- | ------------ | ---------------------------------------------------------- | ----------------- | ---------------------------------------------------------- |
+| 2026 | CLOUDSPLAT | [CLOUDSPLAT: Distributional Contrastive Learning for Tabular Data](https://arxiv.org/abs/2612.44379) | ICML Workshop | |
+| 2026 | MetaFit | [Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning](https://arxiv.org/abs/2612.42039) | CoRR | |
 | 2026 | KERMIT-Boost | [Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting](https://arxiv.org/abs/2612.40352) | CoRR | |
 | 2026 | pTNAS | [pTNAS: Progressive Neural Architecture Search for Tabular Data](https://icml.cc/virtual/2026/poster/66496) | ICML | |
 | 2026 | TabPack | [TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning](https://arxiv.org/abs/2607.05380) | ICML | [![Static Badge](https://badgen.net/badge/color/Code/black?label=)](https://github.com/yandex-research/tabpack) |
@@ -256,6 +258,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 | Date | Name          | Paper or report                                              | Publication | Code or weights                                              |
 | ---: | :------------ | :----------------------------------------------------------- | :---------- | :----------------------------------------------------------- |
+| 2026 | Rondo | [Folding Pretrained Tabular Foundation Models](https://arxiv.org/abs/2612.42556) | CoRR | |
 | 2026 | PICS | [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](https://arxiv.org/abs/2612.35368) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/oroelipas/PICS) |
 | 2026 | XPFN | [XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions](https://arxiv.org/abs/2612.34571) | CoRR | [![Code](https://badgen.net/badge/color/Code/black?label=)](https://github.com/ruid7181/XPFN) |
 | 2026 |  | [The Supervision Ladder for Tabular Foundation Models](https://arxiv.org/abs/2612.28081) | CoRR | |
@@ -368,6 +371,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Anomaly Detection**
 
+- [SPOT-FM: A Zero-Shot Hypothesis Test for Tabular Anomalies via In-Context Synthetic Contrasts](https://arxiv.org/abs/2612.41767)
 - [From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection](https://openreview.net/forum?id=wjpdXrHxUi) [[Code](https://github.com/psorus/Outformer)]
 - [RFOD: Random Forest-based Outlier Detection for Mixed-Type Tabular Data](https://ieeexplore.ieee.org/abstract/document/11629329/) [[Code](https://github.com/YihaoAng/RFOD)]
 - [ReTabAD: A Benchmark for Restoring Semantic Context in Tabular Anomaly Detection](https://openreview.net/forum?id=UFwgg44VZq)
@@ -381,6 +385,7 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Tabular Generation**
 
+- [TabJEPA: Learning Whom to Match for Synthetic Tabular Generation](https://arxiv.org/abs/2612.44082)
 - [NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Text](https://arxiv.org/abs/2612.27110) [[Code](https://github.com/gdiaz95/Synthetic_data_generation_llm)]
 - [Active Tabular Augmentation via Policy-Guided Diffusion Inpainting](https://arxiv.org/abs/2605.10315) [[Code](https://github.com/oooranz/TAP)]
 - [AugMask: Training Diffusion Models on Incomplete Tabular Data via Stochastic Augmentation and Masking](https://arxiv.org/abs/2606.03347) 
@@ -426,6 +431,9 @@ See [General Methods](#general-methods) for recent papers and technical reports,
 
 > **Tabular Understanding**
 
+- [TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models](https://arxiv.org/abs/2612.44254)
+- [CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning](https://arxiv.org/abs/2612.43552)
+- [Provenance-Verified Training Signals for Executable Table Reasoning](https://arxiv.org/abs/2612.37298)
 - [TaTToo: Tool-Grounded Thinking PRM for Test-Time Scaling in Tabular Reasoning](https://openreview.net/forum?id=zc1ezBrr5m)
 - [TableMaster: A Recipe to Advance Table Understanding with Language Models](https://openreview.net/forum?id=YyPZPrPjQD)
 - [TableDART: Dynamic Adaptive Multi-Modal Routing for Table Understanding](https://openreview.net/forum?id=4aZTiLH3fm) [[Code](https://github.com/xiaobo-xing/TableDART)]
